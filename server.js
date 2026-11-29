@@ -595,6 +595,17 @@ async function tanganiGraphQL(req, res) {
 async function router (req, res) {
   const url = new URL(req.url, 'http://localhost');
   const segmen = url.pathname.split('/').filter(Boolean);
+
+  // Eksperimen 3: Endpoint publik dokumentasi OpenAPI (tanpa API key)
+  if (req.method === 'GET' && url.pathname === '/openapi.yaml') {
+    const isiYaml = await fs.readFile(path.join(__dirname, 'openapi.yaml'), 'utf8');
+    res.writeHead(200, {
+      'Content-Type': 'text/yaml; charset=utf-8',
+      'Content-Length': Buffer.byteLength(isiYaml)
+    });
+    return res.end(isiYaml);
+  }
+  
   const aplikasi = await periksaApiKey (req);
   console.log(` aplikasi: ${aplikasi.client}`);
   

@@ -5,7 +5,11 @@ info:
   description: >-
     API destinasi wisata Sulawesi Tengah. Seluruh request wajib menyertakan
     API key. Menambah dan menghapus data memerlukan token dari endpoint /login.
-    Disusun oleh Moh Akbar Nusantara (F5512520037).
+    Disusun oleh HUMAIRA ISLAMI RISYA ADAM  || F5512510006
+                 BAGUS ALDY PUTRA           || F5512510009
+                 ANDHIN ANGGRAINI BANTULU   || F5512510010
+                 CUT SAFIRA                 || F5512510022
+                 MOH AKBAR NUSANTARA        || F5512520037.
 servers:
   - url: http://localhost:3000
     description: Server praktikum
